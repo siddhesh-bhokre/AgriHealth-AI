@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AgriHealth AI Assistant",
+  "description": "An intelligent AI chatbot for Smart Agriculture and Healthcare, offering multilingual support, voice interaction, and automatic context detection to provide expert advice seamlessly.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
